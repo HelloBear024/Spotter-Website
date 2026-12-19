@@ -1,270 +1,101 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="utf-8">
-  <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <title>FitProgress</title>
-  <meta name="description" content="">
-  <meta name="keywords" content="">
-
-  <!-- Favicons -->
-  <link href="assets/img/logo.png" rel="icon">
-  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
-
-  <!-- Fonts -->
-  <link href="https://fonts.googleapis.com" rel="preconnect">
-  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400;1,500;1,600;1,700;1,800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
-
-  <!-- Vendor CSS Files -->
-  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-
-  <!-- Main CSS File -->
-  <link href="assets/css/main.css" rel="stylesheet">
-
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Spotter – workout tracker</title>
+  <meta name="description" content="Spotter is a simple gym workout tracker: log sets, rest timer, sets per muscle, streaks and training with friends.">
+  <meta name="theme-color" content="#0d1512">
+  <meta property="og:title" content="Spotter – workout tracker">
+  <meta property="og:description" content="Spotter is a simple gym workout tracker: log sets, rest timer, sets per muscle, streaks and training with friends.">
+  <meta property="og:image" content="assets/img/screens/home.jpg">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/app-icon.png">
+  <link rel="stylesheet" href="assets/css/main.css">
 </head>
-
-<body class="index-page">
-
-  <header id="header" class="header fixed-top">
-    <div class="branding d-flex align-items-center">
-
-      <div class="container position-relative d-flex align-items-center justify-content-between">
-        <a href="index.html" class="logo d-flex align-items-center">
-          <h1 class="sitename">FitProgress: Goals & Logs</h1>
-        </a>
-
-        <nav id="navmenu" class="navmenu">
-          <ul>
-            <li><a href="#hero" class="active">Main</a></li>
-            <li><a href="#privacy_policy">Privacy Policy</a></li>
-            <li><a href="#contact">Contact</a></li>
-          </ul>
-          <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
-        </nav>
-      </div>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html"><img src="assets/img/app-icon.png" alt="" width="34" height="34">Spotter</a>
+      <nav class="nav" aria-label="Main"><a href="index.html" aria-current="page">Home</a><a href="privacy.html">Privacy</a><a href="delete-account.html">Delete account</a><a href="contact.html">Contact</a></nav>
     </div>
-
   </header>
+  <main id="main">
+    <section class="hero">
+      <div class="wrap">
+        <div>
+          <p class="eyebrow">Workout tracker for iPhone and Android</p>
+          <h1>Track every set. Train with friends.</h1>
+          <p class="lead">Spotter keeps your gym log simple: log sets in seconds, rest with a timer, and see which muscles you've trained this week.</p>
 
-  <main class="main">
-
-    <!-- Hero Section -->
-    <section id="hero" class="hero section dark-background">
-
-      <img src="assets/img/website_main_image.png" alt="" data-aos="fade-in">
-
-
+        <div class="stores">
+          <a class="store" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.47.83-.72 0-1.82-.81-2.99-.79-1.54.02-2.96.9-3.75 2.27-1.6 2.78-.41 6.89 1.15 9.14.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.77.74 2.98.72 1.23-.02 2.01-1.12 2.76-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.39-.92-2.4-3.66zM14.1 5.86c.63-.77 1.06-1.83.94-2.89-.91.04-2.01.61-2.66 1.37-.58.67-1.1 1.76-.96 2.8 1.01.08 2.05-.52 2.68-1.28z"/></svg><span><small>Coming soon to the</small><strong>App Store</strong></span></a>
+          <a class="store" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34a853" d="M3.6 2.2 13.5 12 3.6 21.8c-.36-.2-.6-.6-.6-1.07V3.27c0-.47.24-.87.6-1.07z"/><path fill="#fbbc04" d="m16.8 15.3-3.3-3.3 3.3-3.3 3.72 2.12c.65.37.65 1.3 0 1.67z"/><path fill="#ea4335" d="M16.8 15.3 13.5 12l-9.9 9.8c.33.18.75.2 1.13-.02z"/><path fill="#4285f4" d="M16.8 8.7 4.73 2.22c-.38-.22-.8-.2-1.13-.02L13.5 12z"/></svg><span><small>Coming soon on</small><strong>Google Play</strong></span></a>
+        </div>
+          <p class="note">Free, with a small ad at the bottom of the screen.</p>
+        </div>
+        <div class="phones" aria-hidden="true">
+          <div class="phone back"><img src="assets/img/screens/stats.jpg" alt="" width="640" height="1255"></div>
+          <div class="phone front"><img src="assets/img/screens/home.jpg" alt="" width="640" height="1255"></div>
+        </div>
+      </div>
     </section>
 
-
-    <!-- Download Section -->
-<section id="download" class="download section">
-  <div class="container text-center">
-    <!-- Play Store Link -->
-    <a href="https://play.google.com/store" target="_blank" rel="noopener">
-      <img src="assets/img/google-play-badge.png" alt="Download on the Play Store">
-    </a>
-    <!-- App Store Link (Disabled/Grayed Out) -->
-    <a href="#" class="disabled-store" title="Coming Soon">
-      <img src="assets/img/itunes-app-store-logo.png" alt="Download on the App Store (Coming Soon)">
-    </a>
-  </div>
-</section>
-
-
-  
-
-<section id="privacy_policy" class="privacy-policy section">
-
-      <!-- Section Title -->
-<div class="container section-title" data-aos="fade-up">
-  <span>Privacy Policy</span>
-  <h2>Privacy Policy</h2>
-  <p> Last updated February 25, 2025 </p>
-</div><!-- End Section Title -->
-<br>
-
-<!-- <div class="container">
-  <div class="row g-4 g-lg-0">
-    <div class="col-lg-12 featured" data-aos="zoom-in" data-aos-delay="200">
-      <div class="pricing-item">
-        <h3>Privacy Policy Details</h3>
-        <p>This Privacy Policy explains how Push Up + ("we," "us," or "our") collects, uses, and safeguards your personal information when you use our mobile application, Push Up +, which is designed to help you develop your chest muscles through guided workouts and progress tracking.</p>
-        <br>
-        <p><strong>1. Information We Collect</strong></p>
-        <p><em>Personal Data:</em> We do not collect or store personal data unless you voluntarily provide it—for example, during registration, when you submit feedback, or contact support. Any information you share is used solely to improve your experience with the app.</p>
-        <p><em>Usage Data:</em> We may collect non-personal information, such as device identifiers and app usage statistics, through third-party services. This data helps us understand how our app is used and to improve our services.</p>
-        <br>
-        <p><strong>2. How We Use Your Information</strong></p>
-        <p>Your information is used only to enhance your experience with Push Up +, provide customer support, and communicate updates or improvements. We do not sell or share your data with third parties for marketing purposes.</p>
-        <br>
-        <p><strong>3. Third-Party Services</strong></p>
-        <p>Push Up + may integrate third-party services (such as advertising or analytics providers) that may collect non-personal data. We encourage you to review the privacy policies of these services for more details:</p>
-        <p><a href="https://policies.google.com/privacy" target="_blank">Google Privacy Policy</a></p>
-        <br>
-        <p><strong>4. Data Security</strong></p>
-        <p>We take data security seriously. Although we do not store significant personal data on our servers, we implement appropriate security measures to protect any information you provide. Please note that third-party services maintain their own security practices.</p>
-        <br>
-        <p><strong>5. Your Privacy Rights</strong></p>
-        <p>You have the right to review, update, or delete any personal information you have provided. If you have any concerns or requests regarding your data, please contact us using the details below.</p>
-        <br>
-        <p><strong>6. Children's Privacy</strong></p>
-        <p>Push Up + is not intended for use by children under the age of 13. We do not knowingly collect personal information from children.</p>
-        <br>
-        <p><strong>7. Changes to This Privacy Policy</strong></p>
-        <p>We may update this Privacy Policy from time to time. Any changes will be posted on this page along with an updated revision date.</p>
-        <br>
-        <p><strong>8. Contact Us</strong></p>
-        <p>If you have any questions or concerns about this Privacy Policy or our data practices, please contact us at:</p>
-        <p>Email: <a href="mailto:stefaansu2000@gmail.com">stefaansu2000@gmail.com</a></p>
-      
-      </div>
-    </div>
-  </div>
-</div> -->
-
-<div class="container">
-  <div class="row g-4 g-lg-0">
-    <div class="col-lg-12 featured" data-aos="zoom-in" data-aos-delay="200">
-      <div class="pricing-item">
-        <h3>Privacy Policy for FitProgress</h3>
-        <p>This Privacy Policy explains how FitProgress ("we," "us," or "our") collects, uses, and safeguards your personal information when you use our mobile application, FitProgress, which helps you track your fitness progress through local and optional cloud‑based data storage.</p>
-        <br>
-
-        <p><strong>1. Information We Collect</strong></p>
-        <p><em>Workout &amp; Progress Data:</em> All workout logs, measurements, and progress charts are stored locally on your device by default. If you subscribe, we securely sync this same workout and progress data to our cloud, allowing you to access it across multiple devices.</p>
-        <p><em>Account Data:</em> We collect only the information you provide to create an account or manage your subscription (e.g., email address). This is used solely for account management and billing.</p>
-        <br>
-
-        <p><strong>2. Subscription &amp; Online Storage</strong></p>
-        <p>FitProgress offers an optional monthly subscription that enables cloud backup and sync of your workout &amp; progress data. Payment is handled by the App Store or Google Play; we never store your payment credentials directly. You can cancel anytime via the store; after cancellation, your data remains on the device.</p>
-        <p><strong>Data Deletion:</strong> You may delete all workout data—both local and cloud‑stored—at any time via <em>Settings → Privacy &amp; Data</em> in the app. This action is permanent.</p>
-        <br>
-
-        <p><strong>3. How We Use Your Information</strong></p>
-        <p>Your data powers the core features of FitProgress—logging workouts, generating progress reports, and syncing (if subscribed). We do not share or sell your workout or personal data with third parties for marketing.</p>
-        <br>
-
-        <p><strong>4. Third‑Party Services</strong></p>
-        <p>We use third‑party providers for analytics and payment processing. These services may collect anonymous usage metrics only to help us improve app stability and features. Please review their policies here:</p>
-        <ul>
-          <li><a href="https://policies.google.com/privacy" target="_blank">Google Privacy Policy</a></li>
-          <li><a href="https://developer.apple.com/support/app-privacy/" target="_blank">Apple App Store Privacy</a></li>
-        </ul>
-        <br>
-
-        <p><strong>5. Data Security</strong></p>
-        <p>We encrypt your workout &amp; progress data at rest and in transit. Device‑level protections (PIN, biometrics) are recommended. While we maintain strong safeguards, no system is entirely foolproof.</p>
-        <br>
-
-        <p><strong>6. Your Privacy Rights</strong></p>
-        <p>You can access, update, or delete any personal or workout data at any time via <em>Settings → Privacy &amp; Data</em>. For additional requests, contact us below.</p>
-        <br>
-
-        <p><strong>7. Children’s Privacy</strong></p>
-        <p>FitProgress is not intended for children under 13. We do not knowingly collect data from minors. If you believe we have, please contact us to remove it.</p>
-        <br>
-
-        <p><strong>8. Changes to This Privacy Policy</strong></p>
-        <p>We may revise this policy periodically. Updates appear on this page with the revision date. Continued use indicates acceptance.</p>
-        <br>
-
-        <p><strong>9. Contact Us</strong></p>
-        <p>If you have questions or requests, email us at: <a href="mailto:stefaansu2000@gmail.com">stefaansu2000@gmail.com</a></p>
-      </div>
-    </div><!-- End Pricing Item -->
-  </div>
-</div>
-
-    </section><!-- /Pricing Section -->
-<div> 
-<br>
-<br>
-<br>
-<br>
-<br>
-</div>
-
-    <!-- Contact Section -->
-    <section id="contact" class="contact section">
-
-      <!-- Section Title -->
-      <div class="container section-title" data-aos="fade-up">
-        <span>Contact</span>
-        <h2>Contact</h2>
-        <p>Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit</p>
-      </div><!-- End Section Title -->
-
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-
-        <div class="row gy-4"> 
-
-          <div class="col-lg-6 col-md-6">
-            <div class="info-item d-flex flex-column justify-content-center align-items-center" data-aos="fade-up" data-aos-delay="300">
-              <i class="bi bi-telephone"></i>
-              <h3>Call Us</h3>
-              <p>+1 5589 55488 55</p>
-            </div>
-          </div><!-- End Info Item -->
-
-          <div class="col-lg-6 col-md-6">
-            <div class="info-item d-flex flex-column justify-content-center align-items-center" data-aos="fade-up" data-aos-delay="400">
-              <i class="bi bi-envelope"></i>
-              <h3>Email Us</h3>
-              <p>stefaansu2000@gmail.com</p>
-            </div>
-          </div><!-- End Info Item -->
-
+    <section id="features">
+      <div class="wrap">
+        <h2 class="section-title">Everything you need between sets</h2>
+        <p class="section-lead">No feeds to scroll, no plans to buy. Just your training, logged well.</p>
+        <div class="grid">
+          <div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4v16M18 4v16M3 8v8M21 8v8M6 12h12"/></svg></div><h3>Log a set in seconds</h3><p>Weight and reps, tick it off, next set. Your last workout is right there to repeat.</p></div>
+          <div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2M9 2h6"/></svg></div><h3>Rest timer that stays out of the way</h3><p>Tap the round timer to start your rest, long-press to pick 30 s, 1, 1:30 or 2 min. It alerts you when it's time.</p></div>
+          <div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div><h3>Sets per muscle</h3><p>See how many sets each muscle got this week and whether you're in the 10–20 range that builds muscle.</p></div>
+          <div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2c1 3 4 4.5 4 8.5a4 4 0 0 1-8 0C8 8 9.5 7 10 5c1 1 2 1.5 2-3z"/><path d="M8 15a4 4 0 0 0 8 0"/></svg></div><h3>Streaks and records</h3><p>Weekly goals, streaks and a full history of every workout, filtered by body part.</p></div>
+          <div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M18 14.5a6.5 6.5 0 0 1 3.5 5.5"/></svg></div><h3>Train with friends</h3><p>Add friends, share the workouts you choose and see what they've been lifting.</p></div>
+          <div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="3"/><path d="M11 18h2"/></svg></div><h3>Works without an account</h3><p>Use Spotter fully offline. Create an account only if you want backup and friends.</p></div>
         </div>
-
-         
-        </div>
-
       </div>
+    </section>
 
-    </section><!-- /Contact Section -->
+    <section id="screens">
+      <div class="wrap">
+        <h2 class="section-title">A look inside</h2>
+        <p class="section-lead">Pick your look on first launch: Forest, Blossom, Ocean or Sand.</p>
+        <div class="gallery" tabindex="0" aria-label="App screenshots">
+          <figure><img src="assets/img/screens/welcome.jpg" alt="Spotter welcome screen with theme picker" width="640" height="1255" loading="lazy"><figcaption>Pick your look</figcaption></figure>
+          <figure><img src="assets/img/screens/home.jpg" alt="Home screen with streak, this week's workouts and sets" width="640" height="1255" loading="lazy"><figcaption>Your week at a glance</figcaption></figure>
+          <figure><img src="assets/img/screens/history.jpg" alt="Workout history with exercises, weights and reps" width="640" height="1255" loading="lazy"><figcaption>Every workout, kept</figcaption></figure>
+          <figure><img src="assets/img/screens/stats.jpg" alt="Stats screen with sets per muscle" width="640" height="1255" loading="lazy"><figcaption>Sets per muscle</figcaption></figure>
+        </div>
+      </div>
+    </section>
 
+    <section id="privacy">
+      <div class="wrap">
+        <h2 class="section-title">Your data stays yours</h2>
+        <div class="split">
+          <div class="card"><h3>No account? Nothing leaves your phone.</h3><p>Without an account your workouts are stored only on your device. We never see them.</p></div>
+          <div class="card"><h3>Delete everything, any time</h3><p>Delete your account in the app and your workouts, photos and friends list are removed from our servers right away.</p></div>
+        </div>
+        <p style="margin-top:20px"><a href="privacy.html">Read the privacy policy</a></p>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="card cta">
+          <h2 class="section-title">Questions or ideas?</h2>
+          <p class="section-lead" style="margin:0 auto 20px">Spotter is made by one developer. I read every message.</p>
+          <a class="btn btn-primary" href="contact.html">Contact me</a>
+        </div>
+      </div>
+    </section>
   </main>
-
-  <footer id="footer" class="footer position-relative dark-background">
-
-  
-
-     
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>&copy; 2026 Spotter</span>
+      <nav aria-label="Footer"><a href="index.html" aria-current="page">Home</a><a href="privacy.html">Privacy</a><a href="delete-account.html">Delete account</a><a href="contact.html">Contact</a></nav>
     </div>
-
-    <div class="container copyright text-center mt-4">
-      <p>© <span>Copyright</span> <strong class="px-1 sitename">FitProgress</strong> <span>All Rights Reserved</span></p>
-      <div class="credits">
-      </div>
-    </div>
-
   </footer>
-
-  <!-- Scroll Top -->
-  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
-
-  <!-- Preloader -->
-  <div id="preloader"></div>
-
-  <!-- Vendor JS Files -->
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/php-email-form/validate.js"></script>
-  <script src="assets/vendor/aos/aos.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
-  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
-  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-
-  <!-- Main JS File -->
-  <script src="assets/js/main.js"></script>
-
 </body>
-
 </html>
