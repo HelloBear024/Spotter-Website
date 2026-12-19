@@ -32,7 +32,7 @@ body::before {
     var(--bg);
 }
 a { color: var(--accent); }
-img { max-width: 100%; display: block; }
+img { max-width: 100%; height: auto; display: block; }
 h1, h2, h3 { line-height: 1.15; letter-spacing: -0.02em; margin: 0 0 0.5em; }
 p { margin: 0 0 1em; }
 
