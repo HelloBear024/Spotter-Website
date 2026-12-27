@@ -67,6 +67,7 @@
 
         <h2 id="s5">5. Friends and sharing</h2>
         <p>Your workouts are private by default. If you share a workout, the friends you have accepted can see it, together with your username and profile photo. People who aren't your friends can find you by username but can't see your workouts. You can make a workout private again or remove a friend at any time.</p>
+        <p><strong>Keeping Spotter safe.</strong> When you upload a profile or workout photo, it's checked automatically by <strong>Google Cloud Vision</strong> (SafeSearch) for nudity and graphic violence, and refused if it breaks the <a href="terms.html">Community rules</a>. Google processes the photo only to give us that answer and doesn't keep it. If you block someone, we store who you blocked. If you report someone, we store the report (who reported, who was reported, the reason and anything you wrote) and use it only to review the report; the person reported isn't told who reported them. Legal basis: our legitimate interest, and our duty to the app stores, in keeping users safe.</p>
 
         <h2 id="s6">6. Ads, analytics and crash reports</h2>
         <h3>Ads</h3>
@@ -95,6 +96,7 @@
             <tr><td>Supabase (on Amazon Web Services)</td><td>The database with your account and workouts</td><td>Ireland (EU)</td></tr>
             <tr><td>Google Cloud Storage</td><td>Profile and workout photos</td><td>United States</td></tr>
             <tr><td>Google (Gmail)</td><td>Sending account emails</td><td>EU / United States</td></tr>
+            <tr><td>Google Cloud Vision</td><td>Checking uploaded photos for nudity and violence</td><td>EU / United States</td></tr>
             <tr><td>Google Firebase (Analytics, Crashlytics, Cloud Messaging)</td><td>Usage statistics, crash reports and notifications</td><td>United States</td></tr>
           </tbody>
         </table></div>
@@ -104,6 +106,7 @@
         <ul>
           <li>Account data and workouts: for as long as you have an account.</li>
           <li>Password-reset links: 30 minutes.</li>
+          <li>Reports: while the reported account exists, so repeated abuse can be spotted; they're deleted with that account. Blocks: until you unblock, or either account is deleted.</li>
           <li>Server logs: up to 30 days.</li>
           <li>Analytics: up to 14 months. Crash reports: 90 days.</li>
           <li>After you delete your account, your data is removed from the live database and photo storage immediately. Copies in our providers' backups expire within 30 days.</li>
@@ -138,7 +141,7 @@
   <footer class="site-footer">
     <div class="wrap">
       <span>&copy; 2026 Spotter</span>
-      <nav aria-label="Footer"><a href="index.html">Home</a><a href="privacy.html" aria-current="page">Privacy</a><a href="delete-account.html">Delete account</a><a href="contact.html">Contact</a></nav>
+      <nav aria-label="Footer"><a href="index.html">Home</a><a href="privacy.html" aria-current="page">Privacy</a><a href="terms.html">Terms</a><a href="delete-account.html">Delete account</a><a href="contact.html">Contact</a></nav>
     </div>
   </footer>
 </body>
